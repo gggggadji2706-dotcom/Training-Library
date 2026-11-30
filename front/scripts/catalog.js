@@ -1,4 +1,4 @@
-const courses = [
+const initialCourses = [
   {
     id: 1,
     symbol: 'Py',
@@ -97,6 +97,8 @@ const courses = [
   }
 ];
 
+
+let courses = initialCourses;
 
 let selectedCategory = 'Все курсы';
 
@@ -212,3 +214,11 @@ document.getElementById('subscribeForm').addEventListener('submit', event => {
 });
 
 render();
+
+courseDB.open(initialCourses).then(async () => {
+  courses = await courseDB.getAll();
+  render();
+  console.table(courses);
+}).catch(error => console.error('Ошибка IndexedDB:', error));
+
+
