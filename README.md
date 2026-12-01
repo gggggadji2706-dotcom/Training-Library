@@ -22,7 +22,7 @@
 • CSS3 — для дизайна и адаптивности
 • JavaScript — для интерактивности
 
-[Что мы делали каждый день.pdf]([https://github.com/user-attachments/files/35135593/default.pdf](https://github.com/gggggadji2706-dotcom/Training-Library/blob/main/%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA.pdf))
+[Что мы делали каждый день.pdf](https://github.com/gggggadji2706-dotcom/Training-Library/blob/main/%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA.pdf)
 
 https://www.figma.com/design/P6tdykcaqyR3eGqsbqOe12/Untitled?node-id=0-1&t=Po1f69KFewA3020E-1
 
